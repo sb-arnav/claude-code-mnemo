@@ -1,0 +1,9 @@
+{
+  "name": "mnemo",
+  "description": "The trust layer for AI agent self-improvement, native to Claude Code: auto-curated cross-session memory and self-forged skills, but every lesson carries provenance + a trust score, is challenged by an independent verifier before it sticks (poisoned ones quarantined), and is re-checked by a falsifiable probe. Bounded, auditable, on your own subscription.",
+  "version": "0.3.0",
+  "author": { "name": "mnemo contributors" },
+  "license": "MIT",
+  "keywords": ["memory", "skills", "self-improving", "verification", "trust", "agent-safety", "hermes"],
+  "hooks": "./hooks/hooks.json"
+}
